@@ -12,3 +12,7 @@ Android video streaming application scaffolded for Spyder.
 - **minSdk**: 29
 
 ## Windows desktop app lives in a separate repo: https://github.com/SpydersGit/VideoStreamer-MS-WindowsDesktop-App
+
+## Phase 1 Complete
+
+Material Icons dependency fixed by using `Icons.Default.*` explicit references in HomeScreen.kt (Search, Person, PlayArrow). Both `assembleDebug` and `testDebugUnitTest` build successfully.

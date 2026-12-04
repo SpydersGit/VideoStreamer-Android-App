@@ -8,6 +8,5 @@
         android:fillColor="@color/ic_launcher_foreground"
         android:pathData="M54,30 L54,78 M38,46 L54,30 L70,46 M38,62 L54,78 L70,62"
         android:strokeWidth="6"
-        android:strokeColor="@color/ic_launcher_foreground"
-        android:lineCap="round"/>
+        android:strokeColor="@color/ic_launcher_foreground"/>
 </vector>
